@@ -12,11 +12,11 @@ const educationSectionData = {
   diplomas: [
     {
       title: 'Masters degree in Computer Science',
-      institution: 'Purdue University Northwest',
+      institution: 'Purdue University',
       image: import('@/assets/logos/Purdue.jpg'),
       dates: [new Date('2023.09'), new Date('2025.05')],
-      description: '• 4.0 GPA thus far    ¯\_(ツ)_/¯',
-      links: [website({ url: 'https://www.pnw.edu/' })],
+      description: '• 4.0 GPA',
+      links: [website({ url: 'https://www.purdue.edu/' })],
     },
     {
       title: 'Bachelors degree in Computer Science',
