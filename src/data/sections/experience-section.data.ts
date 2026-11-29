@@ -41,8 +41,7 @@ const experienceSectionData = {
         and principal engineers and prototyping solutions to improve reconstruction fidelity for downstream products
       - Developed a heightmap-based ground-smoothing solution as an alternative to conventional ray-mesh intersection approaches,
        yielding 5x speedup with comparable accuracy, and reducing compute cost by 30-40%
-      - Engineered and deployed a horizontally scalable NeRF DSM pipeline on AWS (Batch, DynamoDB, API Gateway), with cost 
-       optimized compute allocation yielding ~30% savings 
+      - Engineered and deployed a horizontally scalable NeRF DSM pipeline on AWS (Batch, DynamoDB, API Gateway), with cost optimized compute allocation yielding ~30% savings 
       `,
       tagsList: {
         title: 'Technologies',
