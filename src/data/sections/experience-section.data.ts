@@ -37,9 +37,12 @@ const experienceSectionData = {
       image: import('@/assets/logos/eagleview.png'),
       dates: [new Date('2025-10'), null],
       description: `
-      - Project Lead to carve insights, risks and bespoke implementations in Gaussian Splatting based models for improving \
-      visual fidelity and downstream metrics in existing processes such as mesh/DSM generation and pose optimization.
-      - Streamlined and documented internal image processing library for use in traditional 3d reconstruction pipelines and ML pipelines such as Nerf
+      - Led the Gaussian Splatting workstream for 3D aerial reconstruction, defining the technical approach and risks with staff 
+        and principal engineers and prototyping solutions to improve reconstruction fidelity for downstream products
+      - Developed a heightmap-based ground-smoothing solution as an alternative to conventional ray-mesh intersection approaches,
+       yielding 5x speedup with comparable accuracy, and reducing compute cost by 30-40%
+      - Engineered and deployed a horizontally scalable NeRF DSM pipeline on AWS (Batch, DynamoDB, API Gateway), with cost 
+       optimized compute allocation yielding ~30% savings 
       `,
       tagsList: {
         title: 'Technologies',
